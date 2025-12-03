@@ -23,7 +23,7 @@ function App() {
     <Router>
       <div className="app">
         <header>
-          <h1>YOU AND ME.</h1>
+          <h1>YOU AND ME SHOP.</h1>
           <nav>
             <Link to="/">Home</Link>
             <Link to="/products">Products</Link>

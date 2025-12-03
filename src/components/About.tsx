@@ -6,7 +6,7 @@ function About() {
       <h2>YOU AND ME SHOP.</h2>
 
       <p>
-        People choose YOU SHOP because we deliver a shopping experience built on trust, quality, and convenience. Every product is carefully selected to match modern standards, ensuring customers receive items that are durable, trendy, and worth every peso. With transparent pricing and reliable service, buyers feel confident shopping with us.
+        YOU SHOP because we deliver a shopping experience built on trust, quality, and convenience. Every product is carefully selected to match modern standards, ensuring customers receive items that are durable, trendy, and worth every peso. With transparent pricing and reliable service, buyers feel confident shopping with us.
       </p>
 
       <p>

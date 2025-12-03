@@ -108,7 +108,7 @@ function Products({ addToCart }: { addToCart: (p: Product) => void }) {
       description: 'The Harington Jacket captures the iconic 1970s skinhead style, blending vintage aesthetics with modern craftsmanship for a timeless look that resonates with motorcycle enthusiasts and mods alike..',
       specification: 'Classic retro 60s style bomber jacket with tartan lining, Made of 65% Polyester 35% Cotton with 100% Cotton lining, Features buttoned collar, front flap pockets, and inner chest pocket. Comfortable, fashionable, and available in various sizes, Dry clean only; suitable for vintage UK fashion enthusiastsSupplier of army surplus and outdoor wear with reliable delivery and hassle-free returns',
       rating: 4.6,
-      price: 3.49,
+      price: 80.49,
       quantity: 12,
       },
       
